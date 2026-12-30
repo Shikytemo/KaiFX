@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KaiFX</string>
+    <string name="channel_announcements">KaiFX Announcements</string>
+    <string name="channel_overlay">KaiFX Overlay</string>
+    <string name="channel_capture">KaiFX Draft Scan</string>
+</resources>
