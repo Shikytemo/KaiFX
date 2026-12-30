@@ -105,6 +105,8 @@ ca8669c8735c17adf281ecd72ae15362fe9990d3a14d603b28b34673851d6984  KaiFX-V1-x86_6
 
 ## Instalasi
 
+Download APK per-ABI dari [Releases v1](https://github.com/Shikytemo/KaiFX/releases/tag/v1) atau universal dari [KaiFX-OTA](https://github.com/Shikytemo/KaiFX-OTA/releases/tag/v1).
+
 Package `com.kaifx` independen, bisa terpasang berdampingan dengan aplikasi lain.
 
 ```bash
