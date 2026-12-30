@@ -96,11 +96,11 @@ APK universal: `https://github.com/Shikytemo/KaiFX-OTA/releases/download/v1/KaiF
 ## Checksum APK (SHA-256)
 
 ```text
-a596361bc6231e82452848036ee4667511c3514cfa93a0021350ed61dddf0d6c  KaiFX-V1-arm64-v8a.apk
-e8ffa4e31a993fb65088fb2fc24205504e07c4fd4090378fff818863cad8a318  KaiFX-V1-armeabi-v7a.apk
-b5be40c9aef4cdb938cddd63000b74bf6abbb9a75e2a6b67e24c88326271a4da  KaiFX-V1-x86.apk
-ca8669c8735c17adf281ecd72ae15362fe9990d3a14d603b28b34673851d6984  KaiFX-V1-x86_64.apk
-25b0a60f0e8f22cdd37012750786f7b0cad9fe21a12629135ebb89c3c77d0731  KaiFX-V1-universal.apk
+76d5f81072311ada5bd0a80215e1af6dc75c6f59175b129944a9634cfa1ea9ec  KaiFX-V1-arm64-v8a.apk
+1b924441e648678ab815a906f9856e6934565d6effc240fe9b7c6ead40578017  KaiFX-V1-armeabi-v7a.apk
+c54fcbe05c1a7b45afaf1e688b039f9f2fc0df4877e45eddaeec0a93e760623e  KaiFX-V1-x86.apk
+1903cdee59e564a32c7ef2b6c3c093b5e31545e86bc384f878bff413990bb247  KaiFX-V1-x86_64.apk
+c6d69abd884b7288dd86ef39b9019377965a6a589f23062695885201c7c60e84  KaiFX-V1-universal.apk
 ```
 
 ## Instalasi
